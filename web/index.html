@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Flam - Web Viewer</title>
+  <style>
+    body { font-family: sans-serif; background:#111; color:#eee; display:flex; align-items:center; justify-content:center; height:100vh; margin:0; }
+    #card { background:#222; padding:16px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.6); }
+    #frame { max-width:640px; display:block; }
+    .stats { margin-top:8px; font-size:14px; color:#ccc; }
+  </style>
+</head>
+<body>
+  <div id="card">
+    <img id="frame" src="processed_frame.png" alt="Processed frame"/>
+    <div class="stats">FPS: <span id="fps">-</span> &nbsp; Resolution: <span id="res">320x240</span></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

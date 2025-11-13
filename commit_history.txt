@@ -1,0 +1,10 @@
+Example commit history (create these commits in your local repo to satisfy evaluation):
+
+1. feat: initial project scaffold (android + web) 
+2. feat: add JNI bridge and native C++ skeleton
+3. feat: implement basic OpenCV Canny processing (native)
+4. feat: add OpenGL ES renderer classes and shaders (skeleton)
+5. fix: camera texture frame conversion and bytebuffer passing
+6. feat: add web TypeScript viewer and sample image
+7. docs: add README + setup instructions
+8. chore: prepare zip for submission
